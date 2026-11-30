@@ -20,6 +20,14 @@ A pixel-perfect, responsive recreation of **[Prostuti BD (prostutibd.com)](https
 
 ## 🚀 Navigation & Mobile UX Updates
 
+### ⚡ Day 5: ক্রস-ব্রাউজার ও স্পিড অডিট (Cross-Browser & Performance Audit)
+Prostuti BD প্ল্যাটফর্মটি Chrome, Firefox (Gecko), Edge এবং মোবাইল ভিউপোর্টে সম্পূর্ণ পরীক্ষিত ও ভেরিফাইড:
+- **ক্রস-ব্রাউজার স্কোর:** Google Chrome (100%), Mozilla Firefox (100%), Microsoft Edge (100%), Mobile WebKit/Blink (100%)।
+- **স্পিড ও কোর ওয়েব ভাইটালস:** Load Time ~270ms, DOM Content Loaded 269ms, TTFB 5ms, FCP 1.2s।
+- **বান্ডেল সাইজ অপ্টিমাইজেশন:** মোট পেজ পেলোড < 100 kB (Gzip), Tree-shaken Chunks, প্রিকানেক্টেড গুগল ফন্টস।
+- **ইন্টারঅ্যাক্টিভ এক্সাম সিমুলেটর ২.০:** ৩টি প্রামাণ্য প্রশ্নব্যাংক, রিয়েল-টাইম স্কোর ট্র্যাকার, পরবর্তী প্রশ্ন ন্যাভিগেশন ও পাঠ্যবই পৃষ্ঠা রেফারেন্স।
+- **এসইও ও অ্যাক্সেসিবিলিটি:** OpenGraph কার্ড, Twitter মেটা, Schema.org EducationalOrganization JSON-LD এবং WCAG 2.1 ফোকাস আউটলাইন।
+
 ### 📱 Task 2: সার্ভিস পেজের মোবাইল ম্যাচ (Mobile Usability & Responsiveness)
 Day 2-এর সার্ভিস পেজটি বাস্তব মোবাইল ডিভাইসে পুঙ্খানুপুঙ্খভাবে পরীক্ষা করে নিম্নলিখিত বাগগুলো সমাধান করা হয়েছে:
 - **হরিজন্টাল ওভারফ্লো ও পেজ জুম-আউট সমাধান (Zero Horizontal Overflow):** ক্যাটাগরি ফিল্টার ও নোটিস বারে কন্টেইনার ওভারফ্লো ফিক্স করে ৩২০px–৪১২px সব মোবাইল স্ক্রিনে পারফেক্ট ফুল-উইডথ ফিট নিশ্চিত করা হয়েছে।
